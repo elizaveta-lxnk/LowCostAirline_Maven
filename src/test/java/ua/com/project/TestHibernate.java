@@ -33,7 +33,7 @@ public class TestHibernate {
     @Test
     public void testFullAirlineWorkflow() {
         // 1. Створюємо та зберігаємо тестового клієнта
-        Client client = new Client("Єлизавета", "Олексієнко", "liza@example.com");
+        Client client = new Client("Вікторія", "Войтек", "vika" + System.currentTimeMillis() + "@example.com");
         clientRepository.save(client);
         assertNotNull(client.getId(), "Клієнт повинен отримати ID після збереження");
 
